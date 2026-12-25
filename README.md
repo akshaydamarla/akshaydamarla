@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00ff9d&height=180&section=header&text=akshaydamarla&fontSize=50&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Java%20%7C%20Spring%20Boot%20%7C%20React&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00ff9d&height=180&section=header&text=akshaydamarla&fontSize=50&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Student%20%7C%20Developer%20LifeLong%20Learner%20%7C%20React&descAlignY=60&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=39FF14&background=00000000&center=true&vCenter=true&width=600&height=50&lines=cd+%2Fhome%2Fakshaydamarla;Building+APIs+with+Spring+Boot;Solving+DSA+problems+in+Java" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=39FF14&background=00000000&center=true&vCenter=true&width=600&height=50&lines=cd+%2Fhome%2Fakshaydamarla;Building+APIs+with+Spring+Boot;Solving+DSA+Problems" alt="Typing SVG" />
 
 </div>
 
