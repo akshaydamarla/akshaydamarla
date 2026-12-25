@@ -1,10 +1,224 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290">
-<rect width="840" height="290" rx="16" fill="#0d1117"/>
-<path stroke="#273344" d="M0 46H840"/>
-<circle cx="25" cy="23" r="6" fill="#ff605c"/><circle cx="46" cy="23" r="6" fill="#ffbd44"/><circle cx="67" cy="23" r="6" fill="#00ca4e"/>
-<g font-family="Menlo,Consolas,monospace" font-size="19" fill="#e6edf3">
-<text x="420" y="29" text-anchor="middle" fill="#96a6b7" font-size="15">akshay@macbook — zsh</text>
-<text x="28" y="84" fill="#39ff14">~ $ whoami</text>
-<text x="28" y="118">I'm Akshay, a full-stack developer based in India.</text>
-<text x="28" y="158" fill="#64eac0">Education</text><text x="170" y="158">B.Tech CSE · KL University · Class of 2028</text><text x="28" y="189" fill="#64eac0">Cloud</text><text x="170" y="189">AWS Certified Cloud Practitioner</text><text x="28" y="220" fill="#64eac0">Practice</text><text x="170" y="220">400+ LeetCode problems solved</text>
-<text x="28" y="264" fill="#39ff14">~ $</text><rect x="76" y="247" width="11" height="20" fill="#39ff14"><animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/></rect></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 460" width="100%" style="background: #0d1117; border-radius: 8px;" role="img" aria-labelledby="termTitle">
+
+  <title id="termTitle">Akshay Damarla — Animated Developer Profile</title>
+
+  <style>
+
+    /* Global Text Styling */
+
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      fill: #c9d1d9;
+      white-space: pre;
+    }
+
+    .prompt { fill: #39FF14; font-weight: bold; }
+    .cursor { fill: #39FF14; }
+    .cover { fill: #0d1117; }
+    .highlight { fill: #39FF14; font-weight: bold; }
+    .label { fill: #58a6ff; }
+    .header { fill: #8b949e; font-size: 12px; }
+
+    /* Group Timelines */
+
+    .g2 { opacity: 0; animation: reveal 0s forwards 1.0s; }
+    .g3 { opacity: 0; animation: reveal 0s forwards 2.1s; }
+    .g4 { opacity: 0; animation: reveal 0s forwards 3.2s; }
+    .gf { opacity: 0; animation: reveal 0s forwards 4.4s; }
+
+    /* Output Timelines */
+
+    .out1 { opacity: 0; animation: reveal 0s forwards 0.7s; }
+    .out2 { opacity: 0; animation: reveal 0s forwards 1.8s; }
+    .out3 { opacity: 0; animation: reveal 0s forwards 2.9s; }
+    .out4 { opacity: 0; animation: reveal 0s forwards 4.1s; }
+
+    /* Typing Cover Animations */
+
+    .cov1 { animation: typeCov1 0.4s linear forwards 0.2s; }
+    .cov2 { animation: typeCov2 0.5s linear forwards 1.2s; }
+    .cov3 { animation: typeCov3 0.5s linear forwards 2.3s; }
+    .cov4 { animation: typeCov4 0.6s linear forwards 3.4s; }
+
+    /* Cursor Movements */
+
+    .cur1 { animation: moveCur1 0.4s linear forwards 0.2s, blink 0.4s infinite; }
+    .cur2 { animation: moveCur2 0.5s linear forwards 1.2s, blink 0.4s infinite; }
+    .cur3 { animation: moveCur3 0.5s linear forwards 2.3s, blink 0.4s infinite; }
+    .cur4 { animation: moveCur4 0.6s linear forwards 3.4s, blink 0.4s infinite; }
+
+    /* Hide Cursor After Command Execution */
+
+    .cg1 { animation: hide 0s forwards 0.7s; }
+    .cg2 { animation: hide 0s forwards 1.8s; }
+    .cg3 { animation: hide 0s forwards 2.9s; }
+    .cg4 { animation: hide 0s forwards 4.1s; }
+
+    /* Final Idle Cursor */
+
+    .curFinal { animation: blink 0.8s infinite; }
+
+    /* Animation Keyframes */
+
+    @keyframes reveal {
+      to { opacity: 1; }
+    }
+
+    @keyframes hide {
+      to { opacity: 0; visibility: hidden; }
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Typing Cover Keyframes */
+
+    @keyframes typeCov1 { to { x: 78px; width: 0px; } }
+    @keyframes typeCov2 { to { x: 128px; width: 0px; } }
+    @keyframes typeCov3 { to { x: 158px; width: 0px; } }
+    @keyframes typeCov4 { to { x: 198px; width: 0px; } }
+
+    /* Cursor Movement Keyframes */
+
+    @keyframes moveCur1 { to { x: 78px; } }
+    @keyframes moveCur2 { to { x: 128px; } }
+    @keyframes moveCur3 { to { x: 158px; } }
+    @keyframes moveCur4 { to { x: 198px; } }
+
+    /* Reduced Motion Accessibility */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .g2, .g3, .g4, .gf, .out1, .out2, .out3, .out4 {
+        animation: none;
+        opacity: 1;
+      }
+
+      .cover, .cur1, .cur2, .cur3, .cur4 {
+        display: none;
+      }
+
+      .curFinal { animation: none; }
+
+    }
+
+  </style>
+
+  <!-- Terminal Background -->
+
+  <rect width="750" height="460" fill="#0d1117" rx="8" ry="8"/>
+
+  <!-- macOS Terminal Header -->
+
+  <rect width="100%" height="30" fill="#161b22" rx="8" ry="8"/>
+
+  <circle cx="20" cy="15" r="6" fill="#ff5f56"/>
+  <circle cx="40" cy="15" r="6" fill="#ffbd2e"/>
+  <circle cx="60" cy="15" r="6" fill="#27c93f"/>
+
+  <text x="375" y="20" class="header" text-anchor="middle">akshaydamarla@MacBook-Air — zsh</text>
+
+  <g transform="translate(25, 30)">
+
+    <!-- Command 1: Who Am I -->
+
+    <g class="g1">
+
+      <text x="0" y="30"><tspan class="prompt">$ </tspan>whoami</text>
+
+      <rect x="18" y="16" width="60" height="18" class="cover cov1"/>
+
+      <g class="cg1">
+        <rect x="18" y="16" width="8" height="15" class="cursor cur1"/>
+      </g>
+
+      <text x="0" y="55" class="out1">&gt; <tspan class="highlight">Akshay Damarla</tspan> | Full Stack Developer | Java Enthusiast</text>
+
+    </g>
+
+    <!-- Command 2: About Me -->
+
+    <g class="g2">
+
+      <text x="0" y="90"><tspan class="prompt">$ </tspan>cat about.txt</text>
+
+      <rect x="18" y="76" width="110" height="18" class="cover cov2"/>
+
+      <g class="cg2">
+        <rect x="18" y="76" width="8" height="15" class="cursor cur2"/>
+      </g>
+
+      <g class="out2">
+
+        <text x="0" y="115">B.Tech CSE student at KL University, India (Class of 2028).</text>
+
+        <text x="0" y="135">I enjoy building scalable backend systems and full-stack applications</text>
+
+        <text x="0" y="155">using Java, Spring Boot and React. When I'm not building projects,</text>
+
+        <text x="0" y="175">I'm solving DSA problems or exploring cloud technologies and AI.</text>
+
+      </g>
+
+    </g>
+
+    <!-- Command 3: Current Status -->
+
+    <g class="g3">
+
+      <text x="0" y="210"><tspan class="prompt">$ </tspan>status --verbose</text>
+
+      <rect x="18" y="196" width="140" height="18" class="cover cov3"/>
+
+      <g class="cg3">
+        <rect x="18" y="196" width="8" height="15" class="cursor cur3"/>
+      </g>
+
+      <g class="out3">
+
+        <text x="0" y="235"><tspan class="label">Learning    </tspan>: DSA • System Design • Microservices • Cloud Computing</text>
+
+        <text x="0" y="255"><tspan class="label">Building    </tspan>: CodeVersus • PlantGuard AI • Damarla Collections</text>
+
+        <text x="0" y="275"><tspan class="label">Tech Stack  </tspan>: Java • Spring Boot • React • PostgreSQL • AWS • Docker</text>
+
+        <text x="0" y="295"><tspan class="label">Achievements</tspan>: 400+ LeetCode Problems • Academic Topper</text>
+
+        <text x="0" y="315"><tspan class="label">Certified   </tspan>: AWS Certified Cloud Practitioner</text>
+
+      </g>
+
+    </g>
+
+    <!-- Command 4: Availability -->
+
+    <g class="g4">
+
+      <text x="0" y="350"><tspan class="prompt">$ </tspan>cat availability.txt</text>
+
+      <rect x="18" y="336" width="180" height="18" class="cover cov4"/>
+
+      <g class="cg4">
+        <rect x="18" y="336" width="8" height="15" class="cursor cur4"/>
+      </g>
+
+      <text x="0" y="375" class="out4">&gt; <tspan class="highlight">Open to</tspan> Software Engineering Internships &amp; Collaborations</text>
+
+    </g>
+
+    <!-- Final Blinking Cursor -->
+
+    <g class="gf">
+
+      <text x="0" y="415"><tspan class="prompt">$ </tspan></text>
+
+      <rect x="18" y="401" width="8" height="15" class="cursor curFinal"/>
+
+    </g>
+
+  </g>
+
+</svg>
