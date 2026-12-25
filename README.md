@@ -56,4 +56,16 @@
 
 [![HackerRank](https://img.shields.io/badge/HackerRank%20SQL%20Advanced-0d1117?style=for-the-badge&logo=hackerrank&logoColor=39FF14)](https://www.hackerrank.com/certificates/416e135845f6)
 
+###  Find me elsewhere
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF14)](https://linkedin.com/in/akshaydamarla)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=39FF14)](https://www.instagram.com/akshaydamarla)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=39FF14)](https://akshaydamarlaportfolio.vercel.app)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=39FF14)](mailto:2400030175cse1@gmail.com)
+
+</div>
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,50:2c5364,100:0f2027&height=120&section=footer" width="100%"/>
