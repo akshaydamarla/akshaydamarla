@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290">
+<rect width="840" height="290" rx="16" fill="#0d1117"/>
+<path stroke="#273344" d="M0 46H840"/>
+<circle cx="25" cy="23" r="6" fill="#ff605c"/><circle cx="46" cy="23" r="6" fill="#ffbd44"/><circle cx="67" cy="23" r="6" fill="#00ca4e"/>
+<g font-family="Menlo,Consolas,monospace" font-size="19" fill="#e6edf3">
+<text x="420" y="29" text-anchor="middle" fill="#96a6b7" font-size="15">akshay@macbook — zsh</text>
+<text x="28" y="84" fill="#39ff14">~ $ whoami</text>
+<text x="28" y="118">I'm Akshay, a full-stack developer based in India.</text>
+<text x="28" y="158" fill="#64eac0">Education</text><text x="170" y="158">B.Tech CSE · KL University · Class of 2028</text><text x="28" y="189" fill="#64eac0">Cloud</text><text x="170" y="189">AWS Certified Cloud Practitioner</text><text x="28" y="220" fill="#64eac0">Practice</text><text x="170" y="220">400+ LeetCode problems solved</text>
+<text x="28" y="264" fill="#39ff14">~ $</text><rect x="76" y="247" width="11" height="20" fill="#39ff14"><animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/></rect></g></svg>
