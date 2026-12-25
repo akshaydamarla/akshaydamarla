@@ -52,9 +52,6 @@
 - **[Student Portfolio Platform](https://github.com/akshaydamarla/student-portfolio-platform)** helps students showcase their projects and skills in one place.
 - **[4ARMS](https://4arms.vercel.app/)** suggests Free Fire sensitivity settings based on whether you play with finger sleeves.
 
-### SQL certification
-
-[![HackerRank](https://img.shields.io/badge/HackerRank%20SQL%20Advanced-0d1117?style=for-the-badge&logo=hackerrank&logoColor=39FF14)](https://www.hackerrank.com/certificates/416e135845f6)
 
 ###  Find me elsewhere
 
